@@ -1,0 +1,2 @@
+# GooFansOfflineCustomChaptersAddins
+GooFansOfflineCustomChaptersAddins
